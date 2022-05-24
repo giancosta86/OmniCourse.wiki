@@ -23,6 +23,12 @@ A **subject**:
 
 Subjects are **sorted** by **duration** descending, then by **name**.
 
+Subjects within the same *taxonomy level* are considered **duplicate** if they have the same **name**.
+
+## Taxonomy level
+
+Both *taxonomies* and *subjects* are identified as **taxonomy levels**.
+
 
 ## Works
 
@@ -50,8 +56,8 @@ Works are **sorted** as follows:
 
 * works *with completion date* are the second block, and are sorted by **completion date** descending, then by **title**
 
-*Works within a subject* are considered duplicate:
+*Works within a subject* are considered **duplicate** if they have:
 
-* if they have **no completion date** and the same **title**
+* **no completion date** and the same **title**
 
-* if they have the same **title**, **completion date** and **minutes**
+* the same **title**, **completion date** and **minutes**
