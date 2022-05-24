@@ -25,11 +25,15 @@ Subjects are **sorted** by **duration** descending, then by **name**.
 
 Subjects within the same *taxonomy level* are considered **duplicate** if they have the same **name**.
 
-## Taxonomy level
+## Taxonomy levels
 
 Both *taxonomies* and *subjects* are identified as **taxonomy levels**.
 
+A taxonomy level is said to be **meaningful** if it contains:
 
+* either *at least one subject*
+
+* or *any number of works*
 ## Works
 
 A **work** can be any didactic work (such as a course, a book, a tutorial, ...) and:
