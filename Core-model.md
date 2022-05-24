@@ -21,6 +21,9 @@ A **subject**:
 
   * or one or more **works**
 
+Subjects are **sorted** by **duration** descending, then by **name**.
+
+
 ## Works
 
 A **work** can be any didactic work (such as a course, a book, a tutorial, ...) and:
@@ -40,3 +43,15 @@ A **work** can be any didactic work (such as a course, a book, a tutorial, ...) 
   * a **url** - to locate it on the Internet
 
   * a **certificate url** - if you have a certificate you want to show
+
+Works are **sorted** as follows:
+
+* works *without completion date* go first, sorted by **duration** descending, then by **title**
+
+* works *with completion date* are the second block, and are sorted by **completion date** descending, then by **title**
+
+*Works within a subject* are considered duplicate:
+
+* if they have **no completion date** and the same **title**
+
+* if they have the same **title**, **completion date** and **minutes**
