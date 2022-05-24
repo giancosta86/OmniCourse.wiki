@@ -34,6 +34,9 @@ A taxonomy level is said to be **meaningful** if it contains:
 * either *at least one subject*
 
 * or *any number of works*
+
+Only *meaningful* taxonomy levels support backtracking - and are the only ones clickable in the breadcrumb-based path bar.
+
 ## Works
 
 A **work** can be any didactic work (such as a course, a book, a tutorial, ...) and:
