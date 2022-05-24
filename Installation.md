@@ -8,6 +8,18 @@ yarn add react react-dom recharts
 
 Additionally, OmniCourse is packaged as a set of **CommonJS modules** - so you'll need a JavaScript environment compatible with them; in particular, it works with [Webpack](https://webpack.js.org/) and equivalent bundling architectures.
 
+
+## Installation
+
+OmniCourse can be installed like any NPM package:
+
+```
+yarn add @giancosta86/omnicourse
+```
+
+Furthermore, it is written in **TypeScript**, so you can take advantage of type definitions & annotations.
+
+
 ## CSS styling
 
 **The <OmniCourse /> tag, by itself, has no styling** - but it provides a convenient CSS stylesheet that you can import in your bundler or stylesheet processor:
