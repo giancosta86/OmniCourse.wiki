@@ -1,11 +1,11 @@
-## React control changes
+## React control
 
 - The **\<OmniCourse>** component replaces **\<CourseReport>**, with different properties
 
 - The footer only is focused on the overall duration for the current taxonomy level, without the **Total courses** label
 
 
-## Descriptor format changes
+## Descriptor format
 
 - OmniCourse 2 can read the descriptors created for OmniCourse 1! 🥳
 
